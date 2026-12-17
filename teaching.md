@@ -7,40 +7,28 @@ title: Teaching
 
 > Federal University of Pará (UFPA)
 
-<details open>
-<summary><b>Algorithms</b></summary>
+***Algorithms***
 
 - Introduction to the concept of algorithms. Introduction to propositional logic. Primitive data types and operators. Decision structures. Repetition structures. Homogeneous and heterogeneous data structures
 
-</details>
-
-<details open>
-<summary><b>Computer Programming 1</b></summary>
+***Computer Programming 1***
 
 - Overview of algorithms. Procedures. Recursive algorithms. Files.
 
-</details>
-
-<details open>
-<summary><b>Data Structures 1</b></summary>
+***Data Structures 1***
 
 - Basic data structures. Trees. Priority queues. Sorting algorithms.
 
-</details>
 
-<details open>
-<summary><b>Computer Programming 2</b></summary>
+***Computer Programming 2***
 
 - Object-oriented programming.
 
-</details>
-
-<details open>
-<summary><b>Introduction to Natural Language Processing</b></summary>
+***Introduction to Natural Language Processing***
 
 - xx
 
-</details>
+
 
 ---
 
@@ -72,7 +60,7 @@ title: Teaching
 <details>
 <summary><b>GCC151 · Introduction to Natural Language Processing</b></summary>
 
-- History and methodologies of NLP. Basic concepts: corpus, treebanks, Zipf's and Luhn's laws, entropy and language complexity, levels of language processing. Techniques for natural language interpretation and generation. Morphology, morphosyntax and POS tagging. - Syntactic analysis models and techniques. Semantic representation: lexical and sentential semantics. Hands-on practice with NLP toolkits. 
+- History and methodologies of NLP. Basic concepts: corpus, treebanks, Zipf's and Luhn's laws, entropy and language complexity, levels of language processing. Techniques for natural language interpretation and generation. Morphology, morphosyntax and POS tagging. Syntactic analysis models and techniques. Semantic representation: lexical and sentential semantics. Hands-on practice with NLP toolkits. 
 
 </details>
 
