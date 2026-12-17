@@ -49,6 +49,8 @@ Correa Sobrinho, Marialina; Cardoso, P.C.F.; Favero, Eloi L. [Objetos de Aprendi
 
 **Conference Articles**
 
+Santos, D.S., Cardoso, P.C.F., Pinto, V.H.S.C. Quando a Multimodalidade Redistribui Barreiras: Um Estudo com Pessoas com Deficiência Visual em Programação Assistida por IA Generativa. In: Ideias Inovadoras e Resultados Emergentes (Trilha principal - IIRE 2026/IHC 2026) 
+
 Santos, D.S., Cardoso, P.C.F., Pinto, V.H.S.C. [Evaluating Speech-to-Text Models for Brazilian Portuguese in Égua Assist: Supporting Programming Learning for People with Visual Impairments](https://sol.sbc.org.br/index.php/wei/article/view/36242). In: XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2026) , 2026. Cuiabá/MT.
 
 Souza, J.W.C.; Cardoso, P.C.F. [Da sintaxe ao discurso: Evidências introdutórias da correlação entre Universal Dependencies e Rhetorical Structure Theory](https://sol.sbc.org.br/index.php/eniac/article/view/46956/46713). In: 17th Simpósio Brasileiro de Tecnologia da Informação e da Linguagem Humana (STIL), Jornada de Descrição do Português. 2026. Cuiabá/MT.
