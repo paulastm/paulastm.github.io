@@ -2,45 +2,79 @@
 layout: page
 title: Teaching
 ---
-### Courses at UFPA
 
+## 🎓 Current courses: UFPA
 
-**Computer Programming - 2**
+> Federal University of Pará (UFPA)
 
-Object-oriented programming.
+<details open>
+<summary><b>Algorithms</b></summary>
 
+- Introduction to the concept of algorithms. Introduction to propositional logic. Primitive data types and operators. Decision structures. Repetition structures. Homogeneous and heterogeneous data structures
 
-**Introduction to Natural Language Processing**
+</details>
 
-**Algorithms**
+<details open>
+<summary><b>Computer Programming 1</b></summary>
 
-Introduction to the concept of algorithms. Introduction to the concept of propositional logic. Primitive data types and operators. Decision structures. Repetition structures. Homogeneous and heterogeneous data structures.
+- Overview of algorithms. Procedures. Recursive algorithms. Files.
 
+</details>
 
-**Computer Programming - 1**
+<details open>
+<summary><b>Data Structures 1</b></summary>
 
-Overview of algorithms. Procedures. Recursive algorithms. Files. 
+- Basic data structures. Trees. Priority queues. Sorting algorithms.
 
+</details>
 
+<details open>
+<summary><b>Computer Programming 2</b></summary>
 
-**Data Structures - 1**
+- Object-oriented programming.
 
-Basic data structures. Trees. Priority list. Sorting algorithms.
+</details>
 
+<details open>
+<summary><b>Introduction to Natural Language Processing</b></summary>
 
-### Previous courses - at UFLA
+- xx
 
-**GAC 109 - Introduction to Algorithms**
+</details>
 
-Computer operations: Computer architecture overview; Number systems overview. Variables and constants. Sequential, conditional and repetition structures. Vectors and matrices. Files and records. Search algorithms. Internal sorting. Modularization. Recursion. Pointers and dynamic allocation.
+---
 
+## 🕰️ Previous courses: UFLA
 
-**GAC110 - Programming Fundamentals I**
+> Federal University of Lavras (UFLA)
 
-How computers work. Concepts and construction of algorithms. Basic data types. Sequential, conditional and repetition structures. Vectors and matrices. Modularization. Heterogeneous variables.
+<details>
+<summary><b>GAC109 · Introduction to Algorithms</b></summary>
 
+- Computer architecture and number systems overview
+- Variables and constants
+- Sequential, conditional and repetition structures
+- Vectors and matrices
+- Files and records
+- Search algorithms and internal sorting
+- Modularization and recursion
+- Pointers and dynamic allocation
 
-**GCC151 - Introduction to Natural Language Processing**
+</details>
 
-History and methodologies of Natural Language Processing (NLP); Basic concepts: corpus, treebanks, laws of Zipf, Luhn, entropy and complexity of languages, levels of treatment of natural languages. Techniques of Interpretation and Generation of Natural Language. Introduction to morphology and morphosyntax, techniques of morphosyntactic labeling. Models and techniques of syntactic analysis. Models of semantic representation: lexical and sentential semantics. Practice with toolkits and tools of Natural Language Processing.
+<details>
+<summary><b>GAC110 · Programming Fundamentals I</b></summary>
+
+- How computers work. Concepts and construction of algorithms. Basic data types. Sequential, conditional and repetition structures. Vectors and matrices. Modularization. Heterogeneous variables.
+
+</details>
+
+<details>
+<summary><b>GCC151 · Introduction to Natural Language Processing</b></summary>
+
+- History and methodologies of NLP. Basic concepts: corpus, treebanks, Zipf's and Luhn's laws, entropy and language complexity, levels of language processing. Techniques for natural language interpretation and generation. Morphology, morphosyntax and POS tagging. - Syntactic analysis models and techniques. Semantic representation: lexical and sentential semantics. Hands-on practice with NLP toolkits. 
+
+</details>
+
+---
 
