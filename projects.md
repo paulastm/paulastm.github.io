@@ -1,4 +1,4 @@
-[AIM-Health: Suporte baseado em IA para comunicação em saúde mental](https://www.aim-health.ufscar.br/)(current): 
+[AIM-Health: Suporte baseado em IA para comunicação em saúde mental](https://www.aim-health.ufscar.br/) (current): 
 A depressão é um transtorno de saúde mental que afeta grande parte da população global, sendo o segundo fator que mais contribui para a diminuição da expectativa de vida saudável. Soluções baseadas em IA e PLN que auxiliem na identificação de sinais de depressão podem ser úteis tanto no tratamento individual quanto na tomada de decisões de políticas públicas. Este projeto trabalha na proposição e desenvolvimento de soluções de IA e PLN para a detecção e intervenção em casos de saúde mental que, por serem autônomos, podem ter um alcance mais amplo e permitirem o apoio de saúde mental a indivíduos e populações que não teriam acesso a eles de outra forma. <u>Atuo</u> na frente de que investiga relações retóricas, tais como causa e resultado, e sinalizadores discursivos em textos de redes sociais. 
 
 [RST beyond discourse markers](https://sites.google.com/view/rst-poetisa/the-project) (current): 
