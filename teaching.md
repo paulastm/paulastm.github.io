@@ -17,8 +17,7 @@ title: Teaching
 
 ***Data Structures 1***
 
-Basic data structures. Trees. Priority queues. Sorting algorithms.
-<p style="margin-left: 30px; font-size: 0.85em;">
+<p style="margin-left: 30px; font-size: 0.85em; margin-top: -5px;">
 Basic data structures. Trees. Priority queues. Sorting algorithms.
 </p>
 
