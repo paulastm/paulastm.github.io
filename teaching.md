@@ -9,11 +9,11 @@ title: Teaching
 
 ***Algorithms***
 
-- Introduction to the concept of algorithms. Introduction to propositional logic. Primitive data types and operators. Decision structures. Repetition structures. Homogeneous and heterogeneous data structures
+<p style="margin-left: 30px; font-size: 0.85em; margin-top: -10px;">Introduction to the concept of algorithms. Introduction to propositional logic. Primitive data types and operators. Decision structures. Repetition structures. Homogeneous and heterogeneous data structures.</p>
 
 ***Computer Programming 1***
 
-- Overview of algorithms. Procedures. Recursive algorithms. Files.
+<p style="margin-left: 30px; font-size: 0.85em; margin-top: -10px;"> Overview of algorithms. Procedures. Recursive algorithms. Files.</p>
 
 ***Data Structures 1***
 
@@ -23,7 +23,7 @@ Basic data structures. Trees. Priority queues. Sorting algorithms.
 
 ***Computer Programming 2***
 
-- Object-oriented programming.
+<p style="margin-left: 30px; font-size: 0.85em; margin-top: -10px;">Object-oriented programming.</p>
 
 ***Introduction to Natural Language Processing***
 
